@@ -68,3 +68,4 @@ sudo apt-get -y install cuda-toolkit-12-5 cuda-compat-12-5`
 `gedit  detectY8.py`
 
 `(yolo) yolo@yolo-desktop:~/Jetson-Nano2/V8$ python detectY8.py`
+
